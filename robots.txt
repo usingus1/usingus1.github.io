@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://usingus1.github.io/jarotrip/sitemap.xml
